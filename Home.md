@@ -1,5 +1,5 @@
-Welcome to the Conduit-watchdog-server wiki!
+Conduit Watchdog Server 
 
-Тест
+предназначен для управления скриптами на удаленном сервере
 # Тест
 ## Еще тест ашек 
